@@ -12,6 +12,12 @@ Para instalar por QR, abre **FBI → Remote Install → Scan QR Code** y escanea
 
 [![QR de instalación de DDLC-ESP 1.0](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.0.0/QR-DDLC-ESP_1.0.png)](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.0.0/DDLC-ESP_1.0.cia)
 
+## Tráiler
+
+[![Ver el tráiler de DDLC-ESP](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.0.0/Portada-Trailer-DDLC-ESP.jpg)](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.0.0/Trailer-DDLC-ESP.mp4)
+
+[Descargar tráiler (MP4)](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.0.0/Trailer-DDLC-ESP.mp4)
+
 ## Novedades
 
 - **Traducción e interfaz.** Se revisaron diálogos, menús y poemas, con mejoras en el ajuste de líneas y la compatibilidad con tildes, eñes y signos de apertura. Algunos poemas especiales y cartas se acompañan de resúmenes en la pantalla inferior.
