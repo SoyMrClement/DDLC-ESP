@@ -14,9 +14,9 @@ Para instalar por QR, abre **FBI → Remote Install → Scan QR Code** y escanea
 
 ## Tráiler
 
-[![Ver el tráiler de DDLC-ESP](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.0.0/Portada-Trailer-DDLC-ESP.jpg)](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.0.0/Trailer-DDLC-ESP.mp4)
+[![Ver el tráiler de DDLC-ESP](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.0.0/Portada-Trailer-DDLC-ESP.jpg)](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.0.0/Trailer-DDLC-ESP-Jugabilidad.mp4)
 
-[Descargar tráiler (MP4)](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.0.0/Trailer-DDLC-ESP.mp4)
+[Descargar tráiler (MP4)](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.0.0/Trailer-DDLC-ESP-Jugabilidad.mp4)
 
 ## Novedades
 
