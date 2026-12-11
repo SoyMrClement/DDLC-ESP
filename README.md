@@ -1,24 +1,34 @@
-# DDLC-ESP para Nintendo 3DS y 2DS
+# DDLC-ESP 1.1 para Nintendo 3DS y 2DS
 
 Port y traducción al castellano de Doki Doki Literature Club. Proyecto de aficionados sin afiliación con Team Salvato. [Juego original](https://ddlc.moe/).
 
 ## Descarga e instalación
 
-- **[Descargar DDLC-ESP_1.0.cia](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.0.0/DDLC-ESP_1.0.cia)**
-- [Manual de instalación y controles (PDF)](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.0.0/Manual-DDLC-ESP-3DS.pdf)
-- [Código fuente de la versión 1.0](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.0.0/DDLC-ESP-v1.0.0-fuentes.zip)
+- **[Descargar DDLC-ESP_1.1.cia](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.1.0/DDLC-ESP_1.1.cia)**
+- [Manual de juego (PDF)](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.1.0/Manual-DDLC-ESP-3DS-1.1.pdf)
+- [Manual ilustrado (PDF)](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.1.0/Manual-ilustrado-DDLC-ESP-3DS-1.1.pdf)
+- [Código fuente de la versión 1.1](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.1.0/DDLC-ESP-v1.1.0-fuentes.zip)
 
 Para instalar por QR, abre **FBI → Remote Install → Scan QR Code** y escanea la imagen.
 
-[![QR de instalación de DDLC-ESP 1.0](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.0.0/QR-DDLC-ESP_1.0.png)](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.0.0/DDLC-ESP_1.0.cia)
+[![QR de instalación de DDLC-ESP 1.1](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.1.0/QR-DDLC-ESP_1.1.png)](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.1.0/DDLC-ESP_1.1.cia)
+
+## Novedades de la versión 1.1
+
+- **Español e inglés** desde la primera apertura y en Ajustes > Idioma. Los perfiles anteriores conservan sus partidas y desbloqueos.
+- **Barra táctil de diálogo** con botones Menú, Auto y Saltar y un estado visual para Auto y Saltar.
+- **Pausa rediseñada** con tarjetas para Historial, Guardar, Cargar, Menú principal, Ajustes y Ayuda.
+- **Historial y vuelta al menú principal.** El historial permite desplazarse por los diálogos. La confirmación para volver al inicio advierte de la pérdida de progreso sin guardar.
+- **Guardar y cargar** en cuadrícula, con seis ranuras por página, estados visibles y botones de paginación.
+- Manuales revisados y QR de instalación actualizado.
 
 ## Tráiler
 
 [![Ver el tráiler de DDLC-ESP](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.0.0/Portada-Trailer-DDLC-ESP.jpg)](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.0.0/Trailer-DDLC-ESP-Jugabilidad.mp4)
 
-[Descargar tráiler (MP4)](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.0.0/Trailer-DDLC-ESP-Jugabilidad.mp4)
+[Descargar tráiler de jugabilidad de la versión 1.0 (MP4)](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.0.0/Trailer-DDLC-ESP-Jugabilidad.mp4)
 
-## Novedades
+## Funciones del port
 
 - **Traducción e interfaz.** Se revisaron diálogos, menús y poemas, con mejoras en el ajuste de líneas y la compatibilidad con tildes, eñes y signos de apertura. Algunos poemas especiales y cartas se acompañan de resúmenes en la pantalla inferior.
 - **Finales rejugables.** Después de confirmar el final puedes volver al menú y empezar otro recorrido. El perfil conserva el progreso de las colecciones.
@@ -29,9 +39,9 @@ Para instalar por QR, abre **FBI → Remote Install → Scan QR Code** y escanea
 
 ## Compatibilidad y documentación
 
-- Pruebas realizadas en Azahar 2126.0. También se ha comprobado el funcionamiento en consolas físicas.
+- Pruebas realizadas en Azahar 2126.0. La versión 1.0 se comprobó también en consolas físicas.
 - La guía de instalación, controles y funciones está en el manual PDF.
-- Realidades y el selector de idioma son ampliaciones pendientes.
+- Realidades es una ampliación pendiente.
 
 ## Créditos
 
