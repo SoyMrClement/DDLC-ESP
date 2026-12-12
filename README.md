@@ -1,26 +1,26 @@
-# DDLC-ESP 1.2 para Nintendo 3DS y 2DS
+# DDLC-ESP 1.2.1 para Nintendo 3DS y 2DS
 
-Port y traducción al castellano de Doki Doki Literature Club. Proyecto de aficionados sin afiliación con Team Salvato. [Juego original](https://ddlc.moe/).
+Port y traducción de Doki Doki Literature Club. Proyecto de aficionados sin afiliación con Team Salvato. [Juego original](https://ddlc.moe/).
 
 ## Descarga e instalación
 
-- **[Descargar DDLC-ESP_1.2.cia](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.2.0/DDLC-ESP_1.2.cia)**
-- [Manual de juego 1.2 (PDF)](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.2.0/Manual-DDLC-ESP-3DS-1.2.pdf)
-- [Código fuente de la 1.2](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.2.0/DDLC-ESP-v1.2.0-fuentes.zip)
-- [Notas de la 1.2](https://github.com/SoyMrClement/DDLC-ESP/releases/tag/v1.2.0)
+- **[Descargar DDLC-ESP_1.2.1.cia](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.2.1/DDLC-ESP_1.2.1.cia)**
+- [Manual de juego 1.2.1 (PDF)](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.2.1/Manual-DDLC-ESP-3DS-1.2.1.pdf)
+- [Código fuente de la 1.2.1](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.2.1/DDLC-ESP-v1.2.1-fuentes.zip)
+- [Notas de la 1.2.1](https://github.com/SoyMrClement/DDLC-ESP/releases/tag/v1.2.1)
 
 Para instalar por QR, abre **FBI → Remote Install → Scan QR Code** y escanea la imagen.
 
-[![QR de instalación de DDLC-ESP 1.2](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.2.0/QR-DDLC-ESP_1.2.png)](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.2.0/DDLC-ESP_1.2.cia)
+[![QR de instalación de DDLC-ESP 1.2.1](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.2.1/QR-DDLC-ESP_1.2.1.png)](https://github.com/SoyMrClement/DDLC-ESP/releases/download/v1.2.1/DDLC-ESP_1.2.1.cia)
 
-## Novedades de la 1.2
+## Novedades de la 1.2.1
 
-- Ucraniano en el selector inicial y en Ajustes → Idioma, junto al castellano y el inglés.
-- Traducción del guion principal inventariado, las decisiones, los poemas, las cartas, Ayuda, Condecoraciones y Modo cita. Parte de la traducción es asistida y quedan pendientes la revisión lingüística y las pruebas de todas las rutas y finales.
-- Poemas y cartas con texto incrustado en la pantalla superior y traducción en la inferior.
-- En Azahar se comprobaron el cambio de idioma, la lectura en cirílico, el guardado y la carga, el historial y el Modo cita. La 1.2 queda pendiente de prueba en consola física.
+- **Español de Latinoamérica** en el selector inicial y en Ajustes → Idioma, junto al español de España, el inglés y el ucraniano.
+- Adaptación regional de la historia, las decisiones, el minijuego de poemas y el Modo cita.
+- Esta versión se probó en una consola física. En Azahar se comprobaron el arranque, el selector y una conversación y una actividad del Modo cita.
+- El ucraniano sigue en revisión lingüística. Parte de su traducción es asistida.
 
-[Descargas y notas de la versión anterior 1.1](https://github.com/SoyMrClement/DDLC-ESP/releases/tag/v1.1.0)
+[Descargas y notas de la versión anterior 1.2](https://github.com/SoyMrClement/DDLC-ESP/releases/tag/v1.2.0) · [Versión 1.1](https://github.com/SoyMrClement/DDLC-ESP/releases/tag/v1.1.0)
 
 ## Funciones del port
 
